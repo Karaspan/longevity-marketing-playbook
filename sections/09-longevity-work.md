@@ -4,7 +4,7 @@ This playbook comes from work, not theory. Clients are named only where the work
 
 ## Healthspan Digital
 
-I co-founded Healthspan Digital to teach clinics how to sell and market longevity programs, working with physicians in endocrinology and plastic surgery.
+I co-founded Healthspan Digital to teach clinics how to sell and market longevity programs.
 
 ## BioAro
 
@@ -25,7 +25,7 @@ Placements for a plastic surgeon and longevity physician include Beauty and the 
 ## Health and beauty brands
 
 - PR planning and an Instagram strategy for a science-backed nutricosmetic brand.
-- Strategy, booking, an online shop and an affiliate program for a dermatologist, author and speaker, and marketing for a season of her podcast.
+- Strategy, booking, an online shop and an affiliate program for a dermatologist, author and speaker.
 - A book cover for two leading surgeons on longevity and aesthetics.
 
 ## Clients on record

@@ -9,7 +9,7 @@
 
 ## Avoid
 
-- "Reverse ageing", "add years", "prevent disease", "boost immunity".
+- "Reverse aging", "add years", "prevent disease", "boost immunity".
 - "Best", "only", "most advanced", unless independently verified.
 - Discount-led urgency.
 - Before-and-after claims you cannot support, and any patient detail without written consent.

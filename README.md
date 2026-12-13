@@ -2,6 +2,8 @@
 
 How to market and sell a longevity program in a clinic, without hype and without a hard sell.
 
+By [Kara Wood](https://karaspan.github.io), fractional CMO and strategist.
+
 I co-founded Healthspan Digital to teach clinics how to market longevity programs. This playbook sets out the approach, built from my own work: the marketing strategies to launch BioAro's longevity clinics and conferences and the refresh of its branding, the launch of FORM Life + at FORM's campus in Toronto, and booking doctors and scientists as speakers at longevity, health and biohacking conferences.
 
 It is written for clinic owners, medical directors, marketers and front-desk teams. It contains no client data, prices or patient information.
@@ -14,7 +16,7 @@ It is written for clinic owners, medical directors, marketers and front-desk tea
 4. **One patient, many doorways.** Every clinic in the building is a way in, and every conversation asks whether another clinic should be part of the plan.
 5. **The doctors are the brand.** Put them on stages, on podcasts and on camera.
 6. **Make the website easy to buy from,** and readable by search engines and AI assistants.
-7. **Say only what you can stand behind.** No promises to reverse ageing or prevent disease.
+7. **Say only what you can stand behind.** No promises to reverse aging or prevent disease.
 
 ## Sections
 
@@ -32,4 +34,12 @@ It is written for clinic owners, medical directors, marketers and front-desk tea
 
 ## About me
 
-I am Kara Wood, founder of [Kara Wood & Co.](https://karawoodandco.com) and co-founder and Head of Strategy at Tormont Group. As a fractional CMO and strategist, I lead marketing for several clients, including FORM, where I am Head of Marketing. I also co-founded Healthspan Digital. More on my [portfolio site](https://karaspan.github.io) and [LinkedIn](https://www.linkedin.com/in/karamariewood).
+I am Kara Wood, a fractional CMO and strategist. I founded [Kara Wood & Co.](https://karawoodandco.com), I am co-founder and Head of Strategy at Tormont Group, and I co-founded Healthspan Digital. I lead marketing for several clients, including FORM, where I am Head of Marketing. My work spans healthcare and longevity marketing, mining and critical minerals, and AI marketing.
+
+- [Portfolio site](https://karaspan.github.io)
+- [AI Marketing Toolkit](https://github.com/Karaspan/ai-marketing-toolkit), my companion repository on running marketing with AI assistants
+- [GitHub profile](https://github.com/Karaspan) · [LinkedIn](https://www.linkedin.com/in/karamariewood)
+
+## Licence
+
+The text in this repository is shared under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may copy and adapt it, including for client work, as long as you credit Kara Wood and link back to this repository. I chose CC BY rather than a software licence because this is written guidance, not code. It is marketing guidance, not medical or legal advice.

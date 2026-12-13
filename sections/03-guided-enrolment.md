@@ -18,7 +18,7 @@ Longevity programs are built on repeat visits. Pressure can win one appointment.
 
 ## Never
 
-- Promise results, or use phrases such as "reverse ageing" or "add years".
+- Promise results, or use phrases such as "reverse aging" or "add years".
 - Use unqualified superlatives such as "best", "only" or "most advanced".
 - Invent urgency or discount to close.
 - Interpret test results. That is the clinician's job.
